@@ -1,0 +1,286 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: monospace;
+}
+
+/* Start navbar home section */
+
+.navbar-home {
+    background: linear-gradient(to right, #fff 10%, #323332 30%, #232323 70%, #323332 100%);
+    height: 70px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.navbar-home .logo img {
+    width: 120px;
+    height: 60px;
+    border-radius: 10%;
+   
+}
+
+.navbar-home a {
+    text-decoration: none;
+    color: white;
+    font-size: 20px;
+    margin-left: 25px;
+    margin-right: 10px;
+    letter-spacing: 1px;
+}
+
+/* 
+@media screen and (max-width: 800px) {
+ .navbar-home{
+    width: 100%;
+ }
+} */
+/* End navbar home section */
+
+
+/* Start header home section */
+.header-home {
+    height: 580px;
+    background-image: url(imgs/back.jpg);
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.header-home h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 19px;
+   animation: h2move 3s infinite;
+}
+@keyframes h2move{
+    0%  { transform: translate(0,0);}
+    50% { transform: translate(0,15px);}
+    100% { transform: translate(0,0);}
+}
+
+.header-home p {
+    color: white;
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+.header-home a {
+    color: white;
+    text-decoration: none;
+    background-color: hsl(328.75deg 76.19% 24.71%);
+    margin-right: 30px;
+    border-radius: 5px;
+    font-size: 17px;
+    letter-spacing: 1px;
+    animation: bordermove 5s infinite;
+}
+@keyframes bordermove{
+    0%{
+    border-radius: 5px;
+    padding: 10px 20px;
+    }
+    50%{
+   border-radius: 20px;
+   padding: 4px 8px;
+    }
+    100%{
+   border-radius: 5px;
+   padding: 10px 20px;
+    }
+}
+
+.header-home a:nth-of-type(2) {
+    background-color: hsl(165.29deg 53.68% 37.25%);
+}
+
+/* End header home section */
+
+/* Start header home section */
+.children-home h2 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.children-home hr {
+    width: 220px;
+    background-color:red;
+    margin: auto;
+    margin-bottom: 75px;
+    height: 3px;
+}
+
+.children-home-content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    align-items: center;
+
+}
+
+.children-home-content img {
+    width: 40%;
+    height: 350px;
+    margin-bottom: 80px;
+    border-radius: 5px;
+}
+
+.children-home-content p {
+    width: 40%;
+    font-weight: bold;
+    text-align: center;
+    font-size: 20px;
+    line-height: 1.8;
+
+}
+
+
+/* End header home section */
+
+/* Start about home section */
+.about-home {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+    padding: 20px;
+    background-color: hsl(0deg 0% 98.82%);
+
+
+}
+
+.about-content {
+    width: 40%;
+    margin-bottom: 50px;
+    border: 1px solid rgb(27 27 27 / 18%);
+    padding: 20px;
+    margin-bottom: 50px;
+    border-radius: 4px;
+    background-color: #fff;
+    text-align: center;
+}
+
+.about-content img {
+    width: 95%;
+    height: 350px;
+}
+
+.about-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    margin-top: 20px;
+    margin-bottom: 7px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+/*Ebd about home section  */
+
+
+/* Start contact home section */
+.contact-home {
+    background-image: url(imgs/contact\ us.gif);
+    background-size: cover;
+    height: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.contact-home h2 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.contact-home form {
+    width: 80%;
+
+}
+
+.contact-home input,
+.contact-home textarea {
+    width: 100%;
+    margin-bottom: 40px;
+    padding: 14px 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 4px;
+}
+
+.contact-home button {
+    display: block;
+    width: 120px;
+    margin: auto;
+    padding: 10px 20px;
+    border: none;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    background-color: #212121;
+    color: white;
+    font-size: 20px;
+
+}
+
+/* End contact home section */
+
+
+/* Start footer home section */
+.footer-home {
+    background-image: url(imgs/html-color-codes-color-tutorials-hero-00e10b1f.jpg);
+    background-size: cover;
+    height:400px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+
+}
+ .footer-home h2 {
+    color: white;
+    font-size: 30px;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.footer-home form {
+    width: 80%;
+
+}
+
+
+.footer-home input {
+    width: 100%;
+    margin-bottom: 40px;
+    padding: 14px 20px;
+    font-size: 20px;
+    border: none;
+    border-radius: 4px;
+}
+
+.footer-home button {
+    display: block;
+    width: 120px;
+    margin: auto;
+    padding: 10px 20px;
+    border: none;
+    letter-spacing: 2px;
+    border-radius: 5px;
+    background-color: #212121;
+    color: white;
+    font-size: 20px;
+
+}
+
+/* End footer home section */
